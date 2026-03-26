@@ -1,0 +1,393 @@
+/* ===================================
+   PORSCHE WEBSITE - CUSTOM STYLES
+   Minimalist, Clean, Premium Design
+   ================================= */
+
+/* ===== ROOT VARIABLES ===== */
+:root {
+    --color-primary: #dc2626;    /* Porsche Red */
+    --color-dark: #000000;       /* Black */
+    --color-light: #ffffff;      /* White */
+    --color-gray: #9ca3af;       /* Gray */
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ===== GLOBAL STYLES ===== */
+
+/* Smooth scrolling behavior */
+html {
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-primary) var(--color-dark);
+}
+
+/* WebKit scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-primary);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #b91c1c;
+}
+
+/* Remove default margins and set font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+    letter-spacing: 0.025em;
+}
+
+/* ===== HERO SECTION ===== */
+
+/* Hero background with dynamic gradient */
+.hero-bg {
+    background: linear-gradient(135deg, #000 0%, #1a1a1a 50%, #000 100%);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Hero title with staggered animation */
+.hero-title {
+    opacity: 0;
+    animation: slideUpFade 1s ease-out 0.2s forwards;
+    text-shadow: 0 10px 30px rgba(220, 38, 38, 0.3);
+}
+
+/* Hero subtitle animation */
+.hero-subtitle {
+    opacity: 0;
+    animation: slideUpFade 1s ease-out 0.4s forwards;
+}
+
+/* CTA button with scale effect */
+.cta-button {
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 0.1em;
+    font-size: 0.875rem;
+    opacity: 0;
+    animation: slideUpFade 1s ease-out 0.6s forwards;
+}
+
+/* Button shine effect */
+.cta-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left 0.5s;
+}
+
+.cta-button:hover::before {
+    left: 100%;
+}
+
+/* ===== ANIMATIONS ===== */
+
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Fade in up animation for sections */
+.fade-in-up {
+    opacity: 0;
+    animation: slideUpFade 0.8s ease-out forwards;
+}
+
+.animation-delay-1 { animation-delay: 0.1s; }
+.animation-delay-2 { animation-delay: 0.2s; }
+.animation-delay-3 { animation-delay: 0.3s; }
+.animation-delay-4 { animation-delay: 0.4s; }
+.animation-delay-5 { animation-delay: 0.5s; }
+
+/* ===== MODEL CARDS ===== */
+
+.model-card {
+    transition: var(--transition);
+    position: relative;
+}
+
+/* Card hover effect with lift */
+.model-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Card border animation on hover */
+.model-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 2px solid transparent;
+    border-radius: 0.5rem;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+    background: linear-gradient(135deg, var(--color-primary), transparent);
+}
+
+.model-card:hover::before {
+    opacity: 1;
+}
+
+/* Model card image hover effect */
+.model-card .aspect-square {
+    position: relative;
+    overflow: hidden;
+}
+
+.model-card .aspect-square::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent 0%, rgba(0,0,0,0.6) 100%);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.model-card:hover .aspect-square::before {
+    opacity: 1;
+}
+
+/* ===== NAVIGATION ===== */
+
+.nav-link {
+    position: relative;
+    display: inline-block;
+}
+
+/* Animated underline effect */
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--color-primary);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* ===== TIMELINE SECTION ===== */
+
+/* Pulse animation for timeline dots */
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.7);
+    }
+    50% {
+        box-shadow: 0 0 0 10px rgba(220, 38, 38, 0);
+    }
+}
+
+/* Timeline items animation */
+.timeline-item {
+    transition: var(--transition);
+}
+
+.timeline-item:hover {
+    transform: scale(1.02);
+}
+
+/* ===== SCROLL ANIMATIONS ===== */
+
+/* Intersection Observer will handle these */
+[data-animate] {
+    opacity: 0;
+    animation: slideUpFade 0.8s ease-out forwards;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.25rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    /* Mobile menu styling */
+    #mobileMenu {
+        animation: slideDown 0.3s ease-out;
+    }
+
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Hide timeline line on mobile */
+    .timeline-line {
+        display: none;
+    }
+
+    /* Full width cards on mobile */
+    .model-card {
+        width: 100%;
+    }
+}
+
+/* ===== UTILITY ANIMATIONS ===== */
+
+/* Bounce animation for scroll indicator */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(10px);
+    }
+}
+
+/* Smooth text selection */
+::selection {
+    background-color: var(--color-primary);
+    color: var(--color-light);
+}
+
+/* ===== TRANSITION HELPERS ===== */
+
+/* All transitions should be smooth */
+button,
+a,
+input,
+textarea {
+    transition: var(--transition);
+}
+
+/* ===== PREMIUM EFFECTS ===== */
+
+/* Subtle glow effect for primary elements */
+.glow {
+    box-shadow: 0 0 20px rgba(220, 38, 38, 0.3);
+}
+
+/* Backdrop blur for premium feel */
+.backdrop-blur-md {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+/* Gradient text effect */
+.gradient-text {
+    background: linear-gradient(135deg, var(--color-primary), #f87171);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ===== ACCESSIBILITY ===== */
+
+/* Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* Focus styles for keyboard navigation */
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+/* ===== DARK MODE REFINEMENT ===== */
+
+/* Ensure proper contrast */
+body {
+    color: var(--color-light);
+    background-color: var(--color-dark);
+}
+
+/* Text colors for better readability */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--color-light);
+}
+
+p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* ===== ADVANCED HOVER EFFECTS ===== */
+
+/* 3D perspective hover for cards */
+.model-card {
+    perspective: 1000px;
+}
+
+.model-card:hover {
+    transform: translateY(-8px) rotateX(2deg);
+}
+
+/* ===== FOOTER ENHANCEMENTS ===== */
+
+footer a {
+    position: relative;
+}
+
+footer a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background-color: var(--color-primary);
+    transition: width 0.3s ease;
+}
+
+footer a:hover::after {
+    width: 100%;
+}

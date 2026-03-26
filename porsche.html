@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porsche - Performance. Passion. Precision.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="porsche-styles.css">
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden" style="font-family: 'Plus Jakarta Sans', sans-serif;">
+    
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-md z-50 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <div class="text-2xl font-bold tracking-widest text-gray-900">
+                <span class="text-red-600">P</span>ORSCHE
+            </div>
+            
+            <!-- Nav Links -->
+            <div class="hidden md:flex gap-8">
+                <a href="#home" class="nav-link text-sm font-light tracking-wide hover:text-red-600 transition duration-300 text-gray-700">Home</a>
+                <a href="#about" class="nav-link text-sm font-light tracking-wide hover:text-red-600 transition duration-300 text-gray-700">About</a>
+                <a href="#models" class="nav-link text-sm font-light tracking-wide hover:text-red-600 transition duration-300 text-gray-700">Models</a>
+                <a href="#history" class="nav-link text-sm font-light tracking-wide hover:text-red-600 transition duration-300 text-gray-700">History</a>
+            </div>
+            
+            <!-- Mobile Menu Toggle -->
+            <button id="mobileMenuBtn" class="md:hidden">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white/95 border-t border-gray-200">
+            <div class="px-4 py-4 space-y-4">
+                <a href="#home" class="block text-sm font-light tracking-wide hover:text-red-600 text-gray-700">Home</a>
+                <a href="#about" class="block text-sm font-light tracking-wide hover:text-red-600 text-gray-700">About</a>
+                <a href="#models" class="block text-sm font-light tracking-wide hover:text-red-600 text-gray-700">Models</a>
+                <a href="#history" class="block text-sm font-light tracking-wide hover:text-red-600 text-gray-700">History</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen w-full overflow-hidden pt-20">
+        <!-- Background Video/Image with Overlay -->
+        <div class="absolute inset-0 hero-bg" style="background-image: url('https://images.unsplash.com/photo-1552820728-8ac41f1ce891?w=1600&h=900&fit=crop'); background-size: cover; background-position: center;">
+            <!-- Using a gradient as fallback and pseudo-element for image -->
+            <div class="absolute inset-0 bg-gradient-to-r from-white/90 via-white/70 to-transparent z-10"></div>
+        </div>
+        
+        <!-- Hero Content -->
+        <div class="relative z-20 h-full flex flex-col justify-center items-start max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl">
+                <h1 class="hero-title text-6xl md:text-7xl lg:text-8xl font-bold tracking-tighter leading-none mb-6 text-gray-900">
+                    PERFORMANCE. <span class="text-red-600">PASSION.</span> PRECISION.
+                </h1>
+                
+                <p class="hero-subtitle text-gray-700 text-lg md:text-xl font-light leading-relaxed mb-8">
+                    Experience the pinnacle of automotive engineering and design with Porsche, where innovation meets tradition.
+                </p>
+                
+                <!-- CTA Button -->
+                <a href="#models" class="inline-block cta-button bg-red-600 hover:bg-red-700 text-white px-8 py-4 font-semibold tracking-wide transition-all duration-300 transform hover:scale-105">
+                    EXPLORE MODELS
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 animate-bounce">
+            <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="fade-in-up">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6 tracking-tight text-gray-900">
+                        About <span class="text-red-600">Porsche</span>
+                    </h2>
+                    
+                    <p class="text-gray-700 text-lg font-light leading-relaxed mb-6">
+                        Founded in 1931, Porsche has been synonymous with high-performance sports cars and engineering excellence for nearly a century. Every vehicle is a masterpiece of innovation, combining cutting-edge technology with timeless design.
+                    </p>
+                    
+                    <p class="text-gray-700 text-lg font-light leading-relaxed mb-6">
+                        Our commitment to performance and precision has made us a leader in the automotive industry, with a legacy of championship wins and satisfied customers around the world.
+                    </p>
+                    
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-6 mt-10">
+                        <div class="border-l-2 border-red-600 pl-4">
+                            <div class="text-3xl font-bold text-red-600">90+</div>
+                            <div class="text-gray-600 text-sm font-light">Years of Excellence</div>
+                        </div>
+                        <div class="border-l-2 border-red-600 pl-4">
+                            <div class="text-3xl font-bold text-red-600">1M+</div>
+                            <div class="text-gray-600 text-sm font-light">Cars Delivered</div>
+                        </div>
+                        <div class="border-l-2 border-red-600 pl-4">
+                            <div class="text-3xl font-bold text-red-600">6</div>
+                            <div class="text-gray-600 text-sm font-light">Current Models</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Image -->
+                <div class="fade-in-up animation-delay-1">
+                    <div class="relative aspect-square bg-gradient-to-br from-gray-100 to-gray-200 rounded-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600&h=600&fit=crop" alt="Porsche Sports Car" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-r from-red-600/10 to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Models Section -->
+    <section id="models" class="py-20 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight text-gray-900">
+                    Iconic <span class="text-red-600">Models</span>
+                </h2>
+                <p class="text-gray-700 text-lg font-light max-w-2xl mx-auto">
+                    Explore our collection of legendary vehicles, each designed to deliver unparalleled performance and luxury.
+                </p>
+            </div>
+            
+            <!-- Models Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Model 1: 911 -->
+                <div class="model-card group cursor-pointer fade-in-up animation-delay-1">
+                    <div class="relative aspect-square bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg overflow-hidden mb-4 border border-gray-300">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400&h=400&fit=crop" alt="Porsche 911" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10"></div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-red-600 transition duration-300 text-gray-900">911</h3>
+                    <p class="text-gray-700 text-sm font-light mb-4">
+                        The ultimate icon. Timelessly beautiful, impressively powerful, and incredibly emotional.
+                    </p>
+                    <a href="models/911.html" class="flex items-center text-red-600 font-semibold text-sm group-hover:translate-x-2 transition duration-300">
+                        Learn More
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Model 2: Taycan -->
+                <div class="model-card group cursor-pointer fade-in-up animation-delay-2">
+                    <div class="relative aspect-square bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg overflow-hidden mb-4 border border-gray-300">
+                        <img src="https://images.unsplash.com/photo-1517654443271-a1a8b7d7e4f8?w=400&h=400&fit=crop" alt="Porsche Taycan" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10"></div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-red-600 transition duration-300 text-gray-900">Taycan</h3>
+                    <p class="text-gray-700 text-sm font-light mb-4">
+                        Pure electric power meets legendary Porsche performance and heritage.
+                    </p>
+                    <a href="models/taycan.html" class="flex items-center text-red-600 font-semibold text-sm group-hover:translate-x-2 transition duration-300">
+                        Learn More
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Model 3: Panamera -->
+                <div class="model-card group cursor-pointer fade-in-up animation-delay-3">
+                    <div class="relative aspect-square bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg overflow-hidden mb-4 border border-gray-300">
+                        <img src="https://images.unsplash.com/photo-1566023967268-de7a435ce634?w=400&h=400&fit=crop" alt="Porsche Panamera" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10"></div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-red-600 transition duration-300 text-gray-900">Panamera</h3>
+                    <p class="text-gray-700 text-sm font-light mb-4">
+                        Luxury redefined. A four-seater with the heart and soul of a true Porsche.
+                    </p>
+                    <a href="models/panamera.html" class="flex items-center text-red-600 font-semibold text-sm group-hover:translate-x-2 transition duration-300">
+                        Learn More
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Model 4: Macan -->
+                <div class="model-card group cursor-pointer fade-in-up animation-delay-4">
+                    <div class="relative aspect-square bg-gradient-to-br from-gray-200 to-gray-300 rounded-lg overflow-hidden mb-4 border border-gray-300">
+                        <img src="https://images.unsplash.com/photo-1609335131666-8a8f9c3a5d1f?w=400&h=400&fit=crop" alt="Porsche Macan" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent z-10"></div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2 group-hover:text-red-600 transition duration-300 text-gray-900">Macan</h3>
+                    <p class="text-gray-700 text-sm font-light mb-4">
+                        Sporty. Elegant. Unmistakably Porsche. The perfect blend of performance and versatility.
+                    </p>
+                    <a href="models/macan.html" class="flex items-center text-red-600 font-semibold text-sm group-hover:translate-x-2 transition duration-300">
+                        Learn More
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- History Timeline Section -->
+    <section id="history" class="py-20 bg-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight text-gray-900">
+                    Our <span class="text-red-600">Legacy</span>
+                </h2>
+                <p class="text-gray-700 text-lg font-light max-w-2xl mx-auto">
+                    Nine decades of innovation, passion, and unrelenting pursuit of excellence.
+                </p>
+            </div>
+            
+            <!-- Timeline -->
+            <div class="relative">
+                <!-- Timeline line -->
+                <div class="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-red-600 to-transparent hidden md:block"></div>
+                
+                <!-- Timeline Items -->
+                <div class="space-y-12">
+                    
+                    <!-- 1931 -->
+                    <div class="fade-in-up animation-delay-1">
+                        <div class="md:flex items-center">
+                            <div class="md:w-1/2 md:pr-8 md:text-right">
+                                <div class="bg-gray-50 border border-gray-300 rounded-lg p-6 hover:border-red-600 transition duration-300">
+                                    <h3 class="text-2xl font-bold text-red-600 mb-2">1931</h3>
+                                    <p class="text-gray-700 font-light">
+                                        Ferdinand Porsche founds Porsche Design and Engineering in Stuttgart, establishing the foundation for automotive excellence.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="hidden md:flex md:w-12 justify-center my-6 md:my-0">
+                                <div class="w-4 h-4 bg-red-600 rounded-full border-4 border-white"></div>
+                            </div>
+                            <div class="md:w-1/2 md:pl-8"></div>
+                        </div>
+                    </div>
+
+                    <!-- 1948 -->
+                    <div class="fade-in-up animation-delay-2">
+                        <div class="md:flex items-center">
+                            <div class="md:w-1/2 md:pl-8"></div>
+                            <div class="hidden md:flex md:w-12 justify-center my-6 md:my-0">
+                                <div class="w-4 h-4 bg-red-600 rounded-full border-4 border-white"></div>
+                            </div>
+                            <div class="md:w-1/2 md:pl-8">
+                                <div class="bg-gray-50 border border-gray-300 rounded-lg p-6 hover:border-red-600 transition duration-300">
+                                    <h3 class="text-2xl font-bold text-red-600 mb-2">1948</h3>
+                                    <p class="text-gray-700 font-light">
+                                        The first Porsche 356 is born, combining sports car performance with practical daily usability.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 1963 -->
+                    <div class="fade-in-up animation-delay-3">
+                        <div class="md:flex items-center">
+                            <div class="md:w-1/2 md:pr-8 md:text-right">
+                                <div class="bg-gray-50 border border-gray-300 rounded-lg p-6 hover:border-red-600 transition duration-300">
+                                    <h3 class="text-2xl font-bold text-red-600 mb-2">1963</h3>
+                                    <p class="text-gray-700 font-light">
+                                        The legendary 911 is introduced, setting the standard for sports cars for generations to come.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="hidden md:flex md:w-12 justify-center my-6 md:my-0">
+                                <div class="w-4 h-4 bg-red-600 rounded-full border-4 border-white"></div>
+                            </div>
+                            <div class="md:w-1/2 md:pl-8"></div>
+                        </div>
+                    </div>
+
+                    <!-- 2015 -->
+                    <div class="fade-in-up animation-delay-4">
+                        <div class="md:flex items-center">
+                            <div class="md:w-1/2 md:pl-8"></div>
+                            <div class="hidden md:flex md:w-12 justify-center my-6 md:my-0">
+                                <div class="w-4 h-4 bg-red-600 rounded-full border-4 border-white"></div>
+                            </div>
+                            <div class="md:w-1/2 md:pl-8">
+                                <div class="bg-gray-50 border border-gray-300 rounded-lg p-6 hover:border-red-600 transition duration-300">
+                                    <h3 class="text-2xl font-bold text-red-600 mb-2">2015</h3>
+                                    <p class="text-gray-700 font-light">
+                                        The Porsche Taycan is unveiled, marking the brand's commitment to electric vehicle performance.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2024 -->
+                    <div class="fade-in-up animation-delay-5">
+                        <div class="md:flex items-center">
+                            <div class="md:w-1/2 md:pr-8 md:text-right">
+                                <div class="bg-gray-50 border border-gray-300 rounded-lg p-6 hover:border-red-600 transition duration-300">
+                                    <h3 class="text-2xl font-bold text-red-600 mb-2">2024</h3>
+                                    <p class="text-gray-700 font-light">
+                                        Porsche continues to innovate with cutting-edge technology and sustainable performance solutions.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="hidden md:flex md:w-12 justify-center my-6 md:my-0">
+                                <div class="w-4 h-4 bg-red-600 rounded-full border-4 border-white"></div>
+                            </div>
+                            <div class="md:w-1/2 md:pl-8"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-white via-gray-50 to-white border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center fade-in-up">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6 tracking-tight text-gray-900">
+                Ready to Experience <span class="text-red-600">True Performance?</span>
+            </h2>
+            <p class="text-gray-700 text-lg font-light mb-8 max-w-2xl mx-auto">
+                Discover why Porsche has been the choice of enthusiasts and drivers worldwide for nearly a century.
+            </p>
+            <a href="#about" class="inline-block cta-button bg-red-600 hover:bg-red-700 text-white px-10 py-4 font-semibold tracking-wide transition-all duration-300 transform hover:scale-105">
+                SCHEDULE A TEST DRIVE
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Brand -->
+                <div>
+                    <h3 class="text-lg font-bold tracking-widest mb-4">
+                        <span class="text-red-600">P</span>ORSCHE
+                    </h3>
+                    <p class="text-gray-400 text-sm font-light">
+                        Crafting the future of performance, one innovation at a time.
+                    </p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4 tracking-wide">Models</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm font-light">
+                        <li><a href="models/911.html" class="hover:text-red-600 transition duration-300">911</a></li>
+                        <li><a href="models/taycan.html" class="hover:text-red-600 transition duration-300">Taycan</a></li>
+                        <li><a href="models/panamera.html" class="hover:text-red-600 transition duration-300">Panamera</a></li>
+                        <li><a href="models/macan.html" class="hover:text-red-600 transition duration-300">Macan</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Company -->
+                <div>
+                    <h4 class="font-semibold mb-4 tracking-wide">Company</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm font-light">
+                        <li><a href="#about" class="hover:text-red-600 transition duration-300">About</a></li>
+                        <li><a href="careers.html" class="hover:text-red-600 transition duration-300">Careers</a></li>
+                        <li><a href="sustainability.html" class="hover:text-red-600 transition duration-300">Sustainability</a></li>
+                        <li><a href="contact.html" class="hover:text-red-600 transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Social Media -->
+                <div>
+                    <h4 class="font-semibold mb-4 tracking-wide">Follow Us</h4>
+                    <div class="flex gap-4">
+                        <a href="https://facebook.com/porsche" target="_blank" class="text-gray-400 hover:text-red-600 transition duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://twitter.com/porsche" target="_blank" class="text-gray-400 hover:text-red-600 transition duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 9 0 9 0"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/porsche" target="_blank" class="text-gray-400 hover:text-red-600 transition duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" fill="none" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Divider -->
+            <div class="border-t border-gray-700 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center text-gray-600 text-sm font-light">
+                    <p>&copy; 2024 Porsche AG. All rights reserved.</p>
+                    <div class="flex gap-6 mt-4 md:mt-0">
+                        <a href="privacy.html" class="hover:text-red-600 transition duration-300">Privacy Policy</a>
+                        <a href="terms.html" class="hover:text-red-600 transition duration-300">Terms of Use</a>
+                        <a href="cookies.html" class="hover:text-red-600 transition duration-300">Cookie Settings</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="porsche-script.js"></script>
+</body>
+</html>
